@@ -35,7 +35,7 @@ This project demonstrates practical engineering skills often used in financial/p
 ### Run the API
 
 ```powershell
-cd "c:\Users\NHerrmann\Downloads\New folder\PaymentBatchProcessor"
+# From the repository root
 dotnet run --project src/PaymentBatchProcessor.Api
 ```
 
@@ -130,7 +130,7 @@ Sample response shape:
 ## Test
 
 ```powershell
-cd "c:\Users\NHerrmann\Downloads\New folder\PaymentBatchProcessor"
+# From the repository root
 dotnet test PaymentBatchProcessor.sln
 ```
 
